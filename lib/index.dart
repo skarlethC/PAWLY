@@ -1,17 +1,20 @@
 // Export pages
-export '/paginas2da/login/login_widget.dart' show LoginWidget;
-export '/paginas2da/bienvenida/bienvenida_widget.dart' show BienvenidaWidget;
-export '/paginas2da/verification/verification_widget.dart'
-    show VerificationWidget;
-export '/paginas2da/agregar_mascota/agregar_mascota_widget.dart'
+export '/inicio/login/login_widget.dart' show LoginWidget;
+export '/inicio/bienvenida/bienvenida_widget.dart' show BienvenidaWidget;
+export '/inicio/verification/verification_widget.dart' show VerificationWidget;
+export '/mascota/agregar_mascota/agregar_mascota_widget.dart'
     show AgregarMascotaWidget;
-export '/paginas2da/home_page/home_page_widget.dart' show HomePageWidget;
-export '/paginas2da/mascota_info/mascota_info_widget.dart'
-    show MascotaInfoWidget;
-export '/paginas3ra/salud/salud_widget.dart' show SaludWidget;
-export '/paginas3ra/agenda/agenda_widget.dart' show AgendaWidget;
-export '/paginas3ra/mi_cuenta/mi_cuenta_widget.dart' show MiCuentaWidget;
-export '/paginas2da/agregar_mascota_form/agregar_mascota_form_widget.dart'
+export '/inicio/home_page/home_page_widget.dart' show HomePageWidget;
+export '/mascota/mascota_info/mascota_info_widget.dart' show MascotaInfoWidget;
+export '/mascota/agregar_mascota_form/agregar_mascota_form_widget.dart'
     show AgregarMascotaFormWidget;
-export '/paginas2da/editar_mascota/editar_mascota_widget.dart'
+export '/mascota/editar_mascota/editar_mascota_widget.dart'
     show EditarMascotaWidget;
+export '/cuenta/mi_cuenta/mi_cuenta_widget.dart' show MiCuentaWidget;
+export '/salud/salud/salud_widget.dart' show SaludWidget;
+export '/salud/veterinario/veterinario_widget.dart' show VeterinarioWidget;
+export '/agenda/agenda/agenda_widget.dart' show AgendaWidget;
+export '/agenda/agregar_actividad/agregar_actividad_widget.dart'
+    show AgregarActividadWidget;
+export '/agenda/detalle_actividad/detalle_actividad_widget.dart'
+    show DetalleActividadWidget;

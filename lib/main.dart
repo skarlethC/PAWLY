@@ -125,8 +125,8 @@ class _NavBarPageState extends State<NavBarPage> {
     final tabs = {
       'HomePage': HomePageWidget(),
       'Salud': SaludWidget(),
-      'Agenda': AgendaWidget(),
       'MiCuenta': MiCuentaWidget(),
+      'Agenda': AgendaWidget(),
     };
     final currentIndex = tabs.keys.toList().indexOf(_currentPageName);
 
@@ -168,6 +168,7 @@ class _NavBarPageState extends State<NavBarPage> {
                   color: currentIndex == 0
                       ? Colors.white
                       : FlutterFlowTheme.of(context).primaryText,
+                  size: 18.0,
                 ),
                 Text(
                   'Home',
@@ -193,7 +194,7 @@ class _NavBarPageState extends State<NavBarPage> {
                   color: currentIndex == 1
                       ? Colors.white
                       : FlutterFlowTheme.of(context).primaryText,
-                  size: 24.0,
+                  size: 20.0,
                 ),
                 Text(
                   'Salud',
@@ -213,16 +214,14 @@ class _NavBarPageState extends State<NavBarPage> {
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
                 Icon(
-                  const IconData(/* calendarAlt */ 0xf073,
-                      fontFamily: 'FontAwesomeRegular',
-                      fontPackage: 'font_awesome_flutter'),
+                  Icons.person_outline_outlined,
                   color: currentIndex == 2
                       ? Colors.white
                       : FlutterFlowTheme.of(context).primaryText,
-                  size: 24.0,
+                  size: 25.0,
                 ),
                 Text(
-                  'Agenda',
+                  'Mi Cuenta',
                   overflow: TextOverflow.ellipsis,
                   style: TextStyle(
                     color: currentIndex == 2
@@ -239,14 +238,16 @@ class _NavBarPageState extends State<NavBarPage> {
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
                 Icon(
-                  Icons.person_sharp,
+                  const IconData(/* calendarAlt */ 0xf073,
+                      fontFamily: 'FontAwesomeRegular',
+                      fontPackage: 'font_awesome_flutter'),
                   color: currentIndex == 3
                       ? Colors.white
                       : FlutterFlowTheme.of(context).primaryText,
-                  size: 24.0,
+                  size: 20.0,
                 ),
                 Text(
-                  'Mi Cuenta',
+                  'Agenda',
                   overflow: TextOverflow.ellipsis,
                   style: TextStyle(
                     color: currentIndex == 3

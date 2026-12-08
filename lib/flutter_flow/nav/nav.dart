@@ -125,26 +125,6 @@ GoRouter createRouter(AppStateNotifier appStateNotifier) => GoRouter(
           ),
         ),
         FFRoute(
-          name: SaludWidget.routeName,
-          path: SaludWidget.routePath,
-          builder: (context, params) =>
-              params.isEmpty ? NavBarPage(initialPage: 'Salud') : SaludWidget(),
-        ),
-        FFRoute(
-          name: AgendaWidget.routeName,
-          path: AgendaWidget.routePath,
-          builder: (context, params) => params.isEmpty
-              ? NavBarPage(initialPage: 'Agenda')
-              : AgendaWidget(),
-        ),
-        FFRoute(
-          name: MiCuentaWidget.routeName,
-          path: MiCuentaWidget.routePath,
-          builder: (context, params) => params.isEmpty
-              ? NavBarPage(initialPage: 'MiCuenta')
-              : MiCuentaWidget(),
-        ),
-        FFRoute(
           name: AgregarMascotaFormWidget.routeName,
           path: AgregarMascotaFormWidget.routePath,
           builder: (context, params) => AgregarMascotaFormWidget(
@@ -163,6 +143,65 @@ GoRouter createRouter(AppStateNotifier appStateNotifier) => GoRouter(
               ParamType.DocumentReference,
               isList: false,
               collectionNamePath: ['mascota'],
+            ),
+          ),
+        ),
+        FFRoute(
+          name: MiCuentaWidget.routeName,
+          path: MiCuentaWidget.routePath,
+          builder: (context, params) => params.isEmpty
+              ? NavBarPage(initialPage: 'MiCuenta')
+              : MiCuentaWidget(),
+        ),
+        FFRoute(
+          name: SaludWidget.routeName,
+          path: SaludWidget.routePath,
+          builder: (context, params) => params.isEmpty
+              ? NavBarPage(initialPage: 'Salud')
+              : SaludWidget(
+                  mascotaActual: params.getParam(
+                    'mascotaActual',
+                    ParamType.DocumentReference,
+                    isList: false,
+                    collectionNamePath: ['mascota'],
+                  ),
+                ),
+        ),
+        FFRoute(
+            name: VeterinarioWidget.routeName,
+            path: VeterinarioWidget.routePath,
+            builder: (context, params) => NavBarPage(
+                  initialPage: '',
+                  page: VeterinarioWidget(
+                    mascotaActual: params.getParam(
+                      'mascotaActual',
+                      ParamType.DocumentReference,
+                      isList: false,
+                      collectionNamePath: ['mascota'],
+                    ),
+                  ),
+                )),
+        FFRoute(
+          name: AgendaWidget.routeName,
+          path: AgendaWidget.routePath,
+          builder: (context, params) => params.isEmpty
+              ? NavBarPage(initialPage: 'Agenda')
+              : AgendaWidget(),
+        ),
+        FFRoute(
+          name: AgregarActividadWidget.routeName,
+          path: AgregarActividadWidget.routePath,
+          builder: (context, params) => AgregarActividadWidget(),
+        ),
+        FFRoute(
+          name: DetalleActividadWidget.routeName,
+          path: DetalleActividadWidget.routePath,
+          builder: (context, params) => DetalleActividadWidget(
+            actividad: params.getParam(
+              'actividad',
+              ParamType.DocumentReference,
+              isList: false,
+              collectionNamePath: ['actividades'],
             ),
           ),
         )
